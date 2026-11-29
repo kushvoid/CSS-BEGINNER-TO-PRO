@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Fit</title>
+
+    <style>
+        img {
+            width: 400px;
+            height: 400px;
+
+            /* object-fit: contain; */
+            /* object-fit: cover; */
+            object-fit: fill;
+
+            /* Only works with img tag */
+            border: 5px solid indianred;
+        }
+
+        .pic {
+            width: 400px;
+            height: 400px;
+
+            /* object-fit does not work with div */
+            border: 5px solid indianred;
+
+            background-image: url('');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- <img src="./flower.jpg" alt="Flower"> -->
+
+    <img src="./images/royal.png" alt="Royal Image">
+
+    <div class="pic"></div>
+
+</body>
+</html>
