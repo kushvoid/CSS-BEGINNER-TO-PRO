@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #eef2ff;
+        }
+
+        .main {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #172554, #4338ca);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .nav div {
+            padding: 20px;
+        }
+
+        .nav div a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .nav div a:hover {
+            color: #facc15;
+        }
+
+        .content {
+            display: flex;
+            min-height: 81vh;
+            background-color: #e0e7ff;
+        }
+
+        .left, .right {
+            flex: 15%;
+            background-color: #ffffff;
+            box-shadow: 0 0 10px rgba(30,41,59,0.12);
+            padding: 15px 0;
+        }
+
+        .left div, .right div {
+            padding: 12px 15px;
+        }
+
+        .left div a, .right div a {
+            display: block;
+            padding: 14px 18px;
+            text-decoration: none;
+            color: #334155;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .left div a:hover, .right div a:hover {
+            background-color: #4338ca;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .cntr {
+            flex: 70%;
+            padding: 40px;
+        }
+
+        .box {
+            padding: 40px;
+            min-height: 300px;
+            background: white;
+            border: none;
+            border-left: 7px solid #6366f1;
+            border-radius: 15px;
+            color: #334155;
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: justify;
+            box-shadow: 0 5px 20px rgba(30,41,59,0.10);
+        }
+
+        .footer {
+            min-height: 11vh;
+            background: linear-gradient(135deg, #172554, #4338ca);
+            text-align: center;
+            color: white;
+            font-size: 18px;
+            padding: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+
+            .left, .right, .cntr {
+                flex: 100%;
+            }
+
+            .cntr {
+                padding: 20px;
+            }
+
+            .box {
+                padding: 25px;
+                font-size: 16px;
+            }
+
+            .nav div {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="header">
+            <header>
+                <nav class="nav">
+                    <div><a href="#">Home</a></div>
+                    <div><a href="#">Services</a></div>
+                    <div><a href="#">Product</a></div>
+                    <div><a href="#">Gallery</a></div>
+                    <div><a href="#">About</a></div>
+                    <div><a href="#">Contact</a></div>
+                </nav>
+            </header>
+        </div>
+
+        <div class="content">
+
+            <div class="left">
+                <div><a href="#">Home</a></div>
+                <div><a href="#">Services</a></div>
+                <div><a href="#">Product</a></div>
+                <div><a href="#">Gallery</a></div>
+                <div><a href="#">About</a></div>
+                <div><a href="#">Contact</a></div>
+            </div>
+
+            <div class="cntr">
+                <div class="box">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Reprehenderit quae ratione asperiores nisi tenetur molestiae
+                    fugit facilis eos nostrum qui, eius maiores sunt expedita esse
+                    enim quibusdam assumenda facere iste.
+
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Numquam obcaecati iure architecto quis nulla possimus nam eius
+                    necessitatibus rerum, debitis itaque dolorum eum officiis nemo
+                    eligendi maxime nesciunt repellendus.
+
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Quis nihil amet, temporibus optio laboriosam tenetur, vitae quo
+                    beatae eveniet consequuntur, inventore deleniti dolorum sit
+                    odio a repudiandae numquam accusamus impedit.
+                </div>
+            </div>
+
+            <div class="right">
+                <div><a href="#">Home</a></div>
+                <div><a href="#">Services</a></div>
+                <div><a href="#">Product</a></div>
+                <div><a href="#">Gallery</a></div>
+                <div><a href="#">About</a></div>
+                <div><a href="#">Contact</a></div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <footer>
+                © Copyright 2026 | All Rights Reserved
+            </footer>
+        </div>
+
+    </div>
+
+</body>
+</html>
